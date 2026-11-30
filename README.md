@@ -68,3 +68,5 @@ $$ \text{Memoria} = 1.7 \times 10^9 \text{ parámetros} \times 2 \text{ bytes} \
 1. Hugging Face. (2024). *SmolLM2-1.7B-Instruct Model Card*. [https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct)
 2. Allsopp, K., et al. (2019). *Heterogeneity in psychiatric diagnostic classification*. Psychiatry Research. [https://doi.org/10.1016/j.psychres.2019.07.005](https://doi.org/10.1016/j.psychres.2019.07.005)
 
+## Demo en vivo (Hugging Face Space)
+Prueba la aplicación aquí: [Diario Inteligente en Hugging Face](https://huggingface.co/spaces/paomeza/in1050-A3-diario)
